@@ -1,0 +1,12 @@
+2025-10-24T18:28:43: 🚀 Server running on http://0.0.0.0:3000
+2025-10-24T18:28:43: 📊 API Health: http://0.0.0.0:3000/api/health
+2025-10-24T18:28:43: 🌐 Client: http://0.0.0.0:3000
+2025-10-24T18:28:43: 🔧 Environment: development
+2025-10-24T18:28:54: User connected: MFaJEs3CZee9F62aAAAB from: 127.0.0.1
+2025-10-24T18:31:04: 🚀 Server running on http://0.0.0.0:3000
+2025-10-24T18:31:04: 📊 API Health: http://0.0.0.0:3000/api/health
+2025-10-24T18:31:04: 🌐 Client: http://0.0.0.0:3000
+2025-10-24T18:31:04: 🔧 Environment: development
+2025-10-24T18:31:05: User connected: 1SzD0MfUo8yoQfptAAAB from: 127.0.0.1
+2025-10-24T18:31:07: User disconnected: 1SzD0MfUo8yoQfptAAAB Reason: transport close
+2025-10-24T18:31:32: User connected: 327w2T61vBhSyg3PAAAD from: 192.168.1.3
